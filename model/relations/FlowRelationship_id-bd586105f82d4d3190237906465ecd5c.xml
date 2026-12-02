@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="historia y criterios de aceptación"
+    id="id-bd586105f82d4d3190237906465ecd5c">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-d60921c8eb7e4ba398a89e8061db35ed.xml#id-d60921c8eb7e4ba398a89e8061db35ed"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-c09ea91983944fa494401ff35e5ebc98.xml#id-c09ea91983944fa494401ff35e5ebc98"/>
+</archimate:FlowRelationship>

@@ -1,0 +1,13 @@
+<archimate:AssociationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="copia el requerimiento"
+    id="id-986ddc4fffc345068d4df16f3dd7b5c4"
+    directed="true">
+  <source
+      xsi:type="archimate:BusinessRole"
+      href="BusinessRole_id-6c89153c74f7446ab6344a3d163e8df3.xml#id-6c89153c74f7446ab6344a3d163e8df3"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-f70367fec4ec4050be0a934351aeb648.xml#id-f70367fec4ec4050be0a934351aeb648"/>
+</archimate:AssociationRelationship>

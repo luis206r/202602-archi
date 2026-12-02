@@ -1,0 +1,5 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Portal de clientes"
+    id="id-e32bca14a3d4480782a0c9779245c5b9"
+    documentation="Aplicación propia (React + Express) para gestión administrativa. Sin cambios en el destino."/>

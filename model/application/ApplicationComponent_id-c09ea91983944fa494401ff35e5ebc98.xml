@@ -1,0 +1,5 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Claude Code"
+    id="id-c09ea91983944fa494401ff35e5ebc98"
+    documentation="Asistente de desarrollo con IA usado desde VS Code y la terminal."/>

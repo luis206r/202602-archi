@@ -1,0 +1,13 @@
+<archimate:AssociationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="sube el código"
+    id="id-e89e22d3f5e64aa5b87dbf2a42285106"
+    directed="true">
+  <source
+      xsi:type="archimate:BusinessRole"
+      href="BusinessRole_id-6c89153c74f7446ab6344a3d163e8df3.xml#id-6c89153c74f7446ab6344a3d163e8df3"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-b8f48189d614440daa812afd75d63b87.xml#id-b8f48189d614440daa812afd75d63b87"/>
+</archimate:AssociationRelationship>

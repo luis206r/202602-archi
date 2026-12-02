@@ -1,0 +1,13 @@
+<archimate:AssociationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="acuerdos verbales"
+    id="id-045edc865f25447fa34ead515f20d2c8"
+    directed="true">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-7b99da49bd624fa4beaf8cc2532635ea.xml#id-7b99da49bd624fa4beaf8cc2532635ea"/>
+  <target
+      xsi:type="archimate:BusinessRole"
+      href="BusinessRole_id-6c89153c74f7446ab6344a3d163e8df3.xml#id-6c89153c74f7446ab6344a3d163e8df3"/>
+</archimate:AssociationRelationship>

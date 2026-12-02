@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="transferencia manual"
+    id="id-a0eda18ab1ed4dba90d8c9008a80484b">
+  <source
+      xsi:type="archimate:Device"
+      href="Device_id-f3d56dcf5eb046d8b3bda665825b1591.xml#id-f3d56dcf5eb046d8b3bda665825b1591"/>
+  <target
+      xsi:type="archimate:Node"
+      href="Node_id-391b3a3f28c04798a22da88a41843d2e.xml#id-391b3a3f28c04798a22da88a41843d2e"/>
+</archimate:FlowRelationship>

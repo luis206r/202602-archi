@@ -1,0 +1,5 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="GitHub Actions"
+    id="id-2313c42256e54a408771337f04fa568e"
+    documentation="NUEVO. Pipeline de integración y despliegue continuo."/>

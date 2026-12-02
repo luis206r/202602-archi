@@ -1,0 +1,13 @@
+<archimate:AssociationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="pedidos e incidencias"
+    id="id-e717686b7d764c79b23f70e30e7d1dad"
+    directed="true">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-b2e8781301cd4d68937df7c1242a026f.xml#id-b2e8781301cd4d68937df7c1242a026f"/>
+  <target
+      xsi:type="archimate:BusinessRole"
+      href="BusinessRole_id-6c89153c74f7446ab6344a3d163e8df3.xml#id-6c89153c74f7446ab6344a3d163e8df3"/>
+</archimate:AssociationRelationship>

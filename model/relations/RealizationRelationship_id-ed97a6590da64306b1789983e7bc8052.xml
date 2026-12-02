@@ -1,0 +1,11 @@
+<archimate:RealizationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    id="id-ed97a6590da64306b1789983e7bc8052">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-744d8defe8c04a468f18fd0504fe79f7.xml#id-744d8defe8c04a468f18fd0504fe79f7"/>
+  <target
+      xsi:type="archimate:ApplicationService"
+      href="ApplicationService_id-ca85de452bb04f469961fbb619a4197e.xml#id-ca85de452bb04f469961fbb619a4197e"/>
+</archimate:RealizationRelationship>

@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="merge a la rama principal"
+    id="id-df41a5a91235441488f4502b063bec26">
+  <source
+      xsi:type="archimate:Node"
+      href="Node_id-c48b6f709a9f4689a3b48d42fbf0c733.xml#id-c48b6f709a9f4689a3b48d42fbf0c733"/>
+  <target
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-fc1a1224c63541e3888a11bdbbd90070.xml#id-fc1a1224c63541e3888a11bdbbd90070"/>
+</archimate:FlowRelationship>

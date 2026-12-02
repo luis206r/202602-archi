@@ -1,0 +1,5 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="WhatsApp"
+    id="id-b2e8781301cd4d68937df7c1242a026f"
+    documentation="Canal principal de comunicación con el cliente."/>

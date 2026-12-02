@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="pedidos e incidencias (registro obligatorio)"
+    id="id-70064e3085934d118c18c04fb5b02b51">
+  <source
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-4601c31638ab479c907ce109398c810a.xml#id-4601c31638ab479c907ce109398c810a"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-d60921c8eb7e4ba398a89e8061db35ed.xml#id-d60921c8eb7e4ba398a89e8061db35ed"/>
+</archimate:FlowRelationship>

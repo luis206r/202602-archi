@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="push / merge manual"
+    id="id-d6dfe16a20c64865a75eb9bee405d140">
+  <source
+      xsi:type="archimate:Device"
+      href="Device_id-70f7aea8478d4d03942f4a5303fa9c11.xml#id-70f7aea8478d4d03942f4a5303fa9c11"/>
+  <target
+      xsi:type="archimate:Node"
+      href="Node_id-651491473fcd417087e2b7eb09efee74.xml#id-651491473fcd417087e2b7eb09efee74"/>
+</archimate:FlowRelationship>
