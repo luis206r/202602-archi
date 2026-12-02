@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="dispara pipeline"
+    id="id-f33d8285fb57b3bb8f1367b58816520d">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-77dbd5abb69daf4162b46331771f5832.xml#id-77dbd5abb69daf4162b46331771f5832"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-120593c8f7b4f89a111435511264d776.xml#id-120593c8f7b4f89a111435511264d776"/>
+</archimate:TriggeringRelationship>

@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="registro"
+    id="id-db3800f144022f66ce58d4c7d2303a6f">
+  <source
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-44cdc9189d1a44d01b72b4e82eb17efd.xml#id-44cdc9189d1a44d01b72b4e82eb17efd"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-1477c79db9dda6f8299815f12f800200.xml#id-1477c79db9dda6f8299815f12f800200"/>
+</archimate:FlowRelationship>

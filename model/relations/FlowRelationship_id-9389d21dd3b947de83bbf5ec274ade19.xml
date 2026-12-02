@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="despliega al integrar"
+    id="id-9389d21dd3b947de83bbf5ec274ade19">
+  <source
+      xsi:type="archimate:Node"
+      href="Node_id-851c0c00c5b94cad89b9ddb0493b2e27.xml#id-851c0c00c5b94cad89b9ddb0493b2e27"/>
+  <target
+      xsi:type="archimate:Node"
+      href="Node_id-e517421a260a4fd0bc2b2c9422ae0e59.xml#id-e517421a260a4fd0bc2b2c9422ae0e59"/>
+</archimate:FlowRelationship>

@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="ramas, PR y versiones"
+    id="id-800d5f6f18c64a8183d7a8b7b3f60cb6">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-b384ff2fdd9f4c5cb6c7c9a6aeddd3d3.xml#id-b384ff2fdd9f4c5cb6c7c9a6aeddd3d3"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-e1fb2adcf7be439e8467dc575be8cc48.xml#id-e1fb2adcf7be439e8467dc575be8cc48"/>
+</archimate:FlowRelationship>

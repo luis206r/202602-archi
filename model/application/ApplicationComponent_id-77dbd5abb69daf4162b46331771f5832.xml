@@ -1,0 +1,5 @@
+<archimate:ApplicationComponent
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="GitHub"
+    id="id-77dbd5abb69daf4162b46331771f5832"
+    documentation="Repositorios de código, ramas y (en el destino) pull requests."/>
